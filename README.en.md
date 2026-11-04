@@ -21,7 +21,7 @@ JP's Codeless Macro Tool is a free macro tool for Windows. Record your actions o
 2. Install and launch **JP's Codeless Macro Tool**.
 3. Receive subsequent updates through Microsoft Store.
 
-The Store release is **v1.9.0**. The app supports Korean, English, Japanese, Simplified Chinese, Traditional Chinese, Spanish, Brazilian Portuguese, German, and French interfaces. Configure language and hotkeys in [Options](manual/en/09-options-and-hotkeys.md).
+The Store release is **v1.10.0**. The app supports Korean, English, Japanese, Simplified Chinese, Traditional Chinese, Spanish, Brazilian Portuguese, German, and French interfaces. Configure language and hotkeys in [Options](manual/en/09-options-and-hotkeys.md).
 
 ### Need a portable version?
 
