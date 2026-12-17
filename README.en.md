@@ -6,7 +6,7 @@
 
 JP's Codeless Macro Tool is a free macro tool for Windows. Record your actions or add steps such as clicks and text input to build your own automation sequence.
 
-**[Install from Microsoft Store](https://apps.microsoft.com/detail/9NXX9L2ZW52W)** | **[Portable ZIP](https://github.com/plcmanjp/codeless-macro-tool/releases/latest/download/JPsCodelessMacroTool.zip)** | **[User manual](manual/en/README.md)** | **[What's new](release_notes/v1.10.0.en.md)**
+**[Install from Microsoft Store](https://apps.microsoft.com/detail/9NXX9L2ZW52W)** | **[Portable ZIP](https://github.com/plcmanjp/codeless-macro-tool/releases/latest/download/JPsCodelessMacroTool.zip)** | **[User manual](manual/en/README.md)** | **[What's new](release_notes/v1.10.1.en.md)**
 
 ## What you can do
 
@@ -25,9 +25,11 @@ The Store release is **v1.10.0**. The app supports Korean, English, Japanese, Si
 
 ### Need a portable version?
 
-<!-- PORTABLE-RELEASE:PUBLISHED v1.10.0 -->
+<!-- PORTABLE-RELEASE:PREPARED v1.10.1 -->
 
-The latest portable release is **v1.10.0**. Download the [portable ZIP from GitHub Releases](https://github.com/plcmanjp/codeless-macro-tool/releases/latest/download/JPsCodelessMacroTool.zip), extract it into a new folder, and run `JPsCodelessMacroTool.exe`. Get subsequent portable updates from Releases.
+**The v1.10.1 portable release is being prepared.** Until it is published, the latest ZIP on [GitHub Releases](https://github.com/plcmanjp/codeless-macro-tool/releases/latest) may still be v1.10.0. Check the release title before downloading.
+
+To use a portable version, extract `JPsCodelessMacroTool.zip` into a new folder and run `JPsCodelessMacroTool.exe`.
 
 Keep your original projects and settings before copying the files you want to use. Microsoft Store updates go through a separate certification and publication process. Check the Store version above separately from the portable Release version.
 
@@ -62,9 +64,10 @@ The manuals have different reference versions. Check release notes for newer cha
 
 ## Release notes
 
-See the [v1.10.0 English release notes](release_notes/v1.10.0.en.md) for the latest portable release. English notes for Store and portable releases are listed below. Earlier portable-release notes remain available in the [Korean release history](README.md#버전별-릴리스-노트).
+See the [v1.10.1 English release notes](release_notes/v1.10.1.en.md) for the upcoming portable release. English notes for Store and portable releases are listed below. Earlier portable-release notes remain available in the [Korean release history](README.md#버전별-릴리스-노트).
 
 <!-- ENGLISH-RELEASE-LINKS:START -->
+- [v1.10.1](release_notes/v1.10.1.en.md)
 - [v1.10.0](release_notes/v1.10.0.en.md)
 - [v1.9.0](release_notes/v1.9.0.en.md)
 - [v1.8.2](release_notes/v1.8.2.en.md)
