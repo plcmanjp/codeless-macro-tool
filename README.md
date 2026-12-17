@@ -6,7 +6,7 @@
 
 JP's Codeless Macro Tool은 Windows용 무료 매크로 도구입니다. 직접 조작한 동작을 녹화하거나, 클릭과 입력 같은 동작을 스텝으로 추가해 나만의 자동화 순서를 만들 수 있습니다.
 
-**[Microsoft Store에서 설치하기](https://apps.microsoft.com/detail/9NXX9L2ZW52W)** | **[포터블 ZIP](https://github.com/plcmanjp/codeless-macro-tool/releases/latest/download/JPsCodelessMacroTool.zip)** | **[사용자 매뉴얼](manual/README.md)** | **[업데이트 내역](release_notes/v1.10.0.md)**
+**[Microsoft Store에서 설치하기](https://apps.microsoft.com/detail/9NXX9L2ZW52W)** | **[포터블 ZIP](https://github.com/plcmanjp/codeless-macro-tool/releases/latest/download/JPsCodelessMacroTool.zip)** | **[사용자 매뉴얼](manual/README.md)** | **[업데이트 내역](release_notes/v1.10.1.md)**
 
 ## 이런 작업에 사용할 수 있습니다
 
@@ -25,9 +25,11 @@ Store 배포 버전은 **v1.10.0**입니다. 한국어, 영어, 일본어, 중�
 
 ### 설치 없이 실행하는 포터블이 필요한가요?
 
-<!-- PORTABLE-RELEASE:PUBLISHED v1.10.0 -->
+<!-- PORTABLE-RELEASE:PREPARED v1.10.1 -->
 
-포터블 최신 버전은 **v1.10.0**입니다. [GitHub Releases의 포터블 ZIP](https://github.com/plcmanjp/codeless-macro-tool/releases/latest/download/JPsCodelessMacroTool.zip)을 새 폴더에 압축 해제한 뒤 `JPsCodelessMacroTool.exe`를 실행하세요. 이후 포터블 업데이트도 Releases에서 받습니다.
+**v1.10.1 포터블 배포를 준비하고 있습니다.** 공개 완료 전에는 [GitHub Releases](https://github.com/plcmanjp/codeless-macro-tool/releases/latest)의 최신 ZIP이 v1.10.0일 수 있습니다. 사용할 버전을 릴리스 제목에서 확인하세요.
+
+포터블은 `JPsCodelessMacroTool.zip`을 새 폴더에 압축 해제한 뒤 `JPsCodelessMacroTool.exe`로 실행합니다.
 
 기존 프로젝트와 설정은 원본을 보관한 상태에서 필요한 파일을 복사해 사용할 수 있습니다. Microsoft Store 업데이트는 별도 인증과 게시 절차를 거칩니다. 위의 Store 버전과 포터블 Release 버전을 구분해 확인하세요.
 
@@ -67,6 +69,7 @@ Store 배포 버전은 **v1.10.0**입니다. 한국어, 영어, 일본어, 중�
 <!-- RELEASE-INDEX:START -->
 | 버전 | 요약 |
 | --- | --- |
+| [v1.10.1](release_notes/v1.10.1.md) | 프로젝트 덮어쓰기 방지: 첫 스텝을 추가하며 새 프로젝트 이름을 정할 때 같은 이름의 프로젝트가 이미 있으면... |
 | [v1.10.0](release_notes/v1.10.0.md) | 앱 안에서 보는 사용설명서: 한국어와 영어 설명서를 인터넷 연결 없이 열 수 있습니다. |
 | [v1.9.0](release_notes/v1.9.0.md) | 9개 언어 UI 지원: 기존 한국어, 영어, 일본어, 중국어 간체, 중국어 번체, 스페인어에 브라질 포르투갈... |
 | [v1.8.2](release_notes/v1.8.2.md) | 표시 문구 가독성 개선: 화면에 표시되는 안내 문장에서 긴 대시와 가운데점 계열 기호를 문맥에 맞는 일반 문... |
